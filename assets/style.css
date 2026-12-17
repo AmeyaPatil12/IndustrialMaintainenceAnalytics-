@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap');
+html, body, p, label, h1, h2, h3 { font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif; }
+h1, h2, h3 { font-weight: 500; }
+[data-testid="stMetric"] { background:#1a2839; border-left:3px solid #d9a441; padding:12px 16px; }
